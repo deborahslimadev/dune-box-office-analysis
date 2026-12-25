@@ -19,7 +19,20 @@ The dashboard combines box office data and character appearance records to explo
 
 ## Dashboard Preview
 
-*Screenshots of the dashboard will be displayed below.*
+### Dashboard View 1
+![Dune Dashboard 1](images/Screenshot%202026-12-25%20181934.png)
+
+### Dashboard View 2
+![Dune Dashboard 2](images/Screenshot%202026-12-25%20181945.png)
+
+### Dashboard View 3
+![Dune Dashboard 3](images/Screenshot%202026-12-25%20181957.png)
+
+### Dashboard View 4
+![Dune Dashboard 4](images/Screenshot%202026-12-25%20182006.png)
+
+### Dashboard View 5
+![Dune Dashboard 5](images/Screenshot%202026-12-25%20182016.png)
 
 ## Tools & Technologies
 
